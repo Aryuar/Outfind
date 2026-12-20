@@ -32,7 +32,7 @@ Additionally, it features a **Travel Packer** module that generates a customized
 
 This project is built using **React Native** with **Expo**.
 
-- **Core Framework:** React Native (Expo SDK 52)
+- **Core Framework:** React Native (Expo SDK 54)
 - **Language:** TypeScript
 - **AI Service:** Google Gemini API (`gemini-2.5-flash-image`)
 - **Weather Data:** Open-Meteo API (Geocoding & Forecast)
